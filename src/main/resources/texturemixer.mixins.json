@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "de.texturemixer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityRendererMixin",
+    "KillFxMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
